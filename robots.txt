@@ -1,0 +1,2 @@
+User-agent: *
+Sitemap: https://daigorou-addon.github.io/sitemap.xml
